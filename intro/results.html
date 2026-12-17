@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+  <title>너울 | 설문 합계</title>
+  <meta name="theme-color" content="#0c141c">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <!-- 소개 페이지에서 이 화면으로 가는 링크는 만들지 않는다. 암호 확인은 서버(Code.gs)가 한다. -->
+  <div class="results-page">
+    <h1>설문 합계</h1>
+    <form class="q" id="key-form" novalidate>
+      <label class="q-title" for="key">암호</label>
+      <input id="key" name="key" type="password" autocomplete="current-password" maxlength="200">
+      <p class="error" id="key-error" role="alert"></p>
+      <button type="submit" class="cta" id="load">결과 보기</button>
+      <p class="note">합계만 보여 줍니다. 이름, 연락처, 직접 쓴 글은 이 화면에 나오지 않습니다. 직접 쓴 글은 스프레드시트에서 봅니다.</p>
+    </form>
+    <div id="dashboard" aria-live="polite"></div>
+  </div>
+
+  <script src="config.js?v=1"></script>
+  <script src="results.js?v=1"></script>
+</body>
+</html>
