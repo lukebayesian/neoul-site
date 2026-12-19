@@ -49,7 +49,7 @@ nvtms 와 기존 너울 설문의 시트·스크립트를 **쓰지 않고 새로
 
 ## 임시 값 (확정되면 바꾸기, 코드에 TODO 표시)
 
-- 유료 시범 월 4.9만 원: `intro/index.html`(요금 카드, 12번 보기, 신청 버튼의 `data-offer`), `apps-script/Code.gs`(`PILOT_VALUES`)
+- 유료 시범 월 4만 9천 원(49,000원, 화면 글자만 바꿨고 저장되는 내부 이름은 "4.9만" 그대로): `intro/index.html`(요금 카드, 12번 보기, 신청 버튼의 `data-offer`), `apps-script/Code.gs`(`PILOT_VALUES`)
 - 연락처 파기 2027-03-20: `intro/config.js`. 날짜가 되면 시트의 `nickname`, `contact` 칸을 직접 지운다(자동 삭제 없음).
 - `noindex`: `intro/index.html`. 공개 홍보를 시작할 때 지운다.
 

@@ -4,7 +4,7 @@
 
 // 문항별로 받을 수 있는 값. intro/index.html 의 보기와 같아야 한다.
 const PRICES = ['1만 원', '2만 원', '3만 원', '5만 원', '7만 원', '10만 원', '15만 원', '20만 원 이상'];
-// TODO(임시 값): 유료 시범 가격 월 4.9만 원. 바꾸면 index.html 의 value 도 함께 바꾼다.
+// TODO(임시 값): 유료 시범 가격 월 4만 9천 원(49,000원). 아래 "4.9만" 은 시트에 저장되는 내부 이름이다. 바꾸면 index.html 의 value·data-offer 도 함께 바꾼다.
 const PILOT_VALUES = {
   owner: { key: 'pilot_tier', values: ['마감 돕기 4.9만', '매출 늘리기 4.9만'] },
   worker: { key: 'pilot', values: ['참여', '사장님 동의 시'] },

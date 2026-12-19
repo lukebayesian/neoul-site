@@ -170,6 +170,7 @@ a.ghost { color: var(--text); }
 .price-cards em { font-style: normal; font-size: 11px; color: var(--on-primary); background: var(--primary); border-radius: 10px; padding: 1px 8px; vertical-align: 3px; }
 .price-cards .who { margin: 4px 0 12px; color: var(--muted); font-size: 14px; }
 .price-cards .amount { margin: 0; font-size: 26px; font-weight: 700; color: var(--primary); }
+.price-cards .amount small { font-size: 14px; font-weight: 600; color: var(--muted); }
 .section .note { margin-top: 12px; }
 
 #faq details { background: var(--low); border-radius: 14px; padding: 4px 18px; margin-top: 10px; }

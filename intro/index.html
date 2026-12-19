@@ -13,7 +13,7 @@
   <meta property="og:title" content="너울 NEOUL · 혼술바 매장 도구 (준비 중)">
   <meta property="og:description" content="사장님·직원·손님 설문. 1~2분이면 됩니다.">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body class="intro-page">
   <header class="nav-top">
@@ -94,19 +94,19 @@
     <section id="pricing" class="wrap section" aria-labelledby="pricing-title">
       <p class="eyebrow">유료 시범 (예정가)</p>
       <h2 id="pricing-title">어느 쪽이 더 급하신가요?</h2>
-      <!-- TODO(임시 값): 유료 시범 가격 월 4.9만 원. -->
+      <!-- TODO(임시 값): 유료 시범 가격 월 4만 9천 원(49,000원). 화면 글자만 바꿨고, 아래 value 와 data-offer 의 "4.9만" 은 시트에 저장되는 내부 이름이라 그대로 둔다. -->
       <ul class="price-cards">
         <li>
           <h3>마감 돕기</h3>
           <p class="who">마감에 드는 시간과 어긋남을 줄이고 싶을 때</p>
-          <p class="amount">월 4.9만 원</p>
+          <p class="amount">월 4만 9천 원 <small>(49,000원)</small></p>
           <ul><li>지출 입력·매출 보기 <em class="state dev">개발 중</em></li><li>재고·현금 기록 대조 <em class="state soon">준비 중</em></li></ul>
           <button type="button" class="cta" data-cta="offer_close" data-offer="마감 돕기 4.9만">마감 돕기 신청 설문</button>
         </li>
         <li>
           <h3>매출 늘리기</h3>
           <p class="who">손님이 더 자주, 더 편하게 오게 하고 싶을 때</p>
-          <p class="amount">월 4.9만 원</p>
+          <p class="amount">월 4만 9천 원 <small>(49,000원)</small></p>
           <ul><li>메뉴·매장 안내 웹 <em class="state live">볼 수 있음</em></li><li>좌석 선택·주문 <em class="state dev">시험 중</em></li><li>단골 알림·혼잡도 안내 <em class="state soon">준비 중</em></li></ul>
           <button type="button" class="cta" data-cta="offer_sales" data-offer="매출 늘리기 4.9만">매출 늘리기 신청 설문</button>
         </li>
@@ -329,9 +329,9 @@
           <div class="q" data-required="pilot_tier">
             <p class="q-title">12. 유료 시범에 신청하시겠어요?</p>
             <div class="options column">
-              <!-- TODO(임시 값): 유료 시범 가격 월 4.9만 원. 확정되면 index.html, apps-script/Code.gs 를 함께 바꾼다. -->
-              <label><input type="radio" name="pilot_tier" value="마감 돕기 4.9만" data-pilot>신청 · 마감 돕기 (월 4.9만 원)</label>
-              <label><input type="radio" name="pilot_tier" value="매출 늘리기 4.9만" data-pilot>신청 · 매출 늘리기 (월 4.9만 원)</label>
+              <!-- TODO(임시 값): 유료 시범 가격 월 4만 9천 원(49,000원). value 의 "4.9만" 은 내부 이름이라 그대로 둔다(바꾸면 apps-script/Code.gs 의 PILOT_VALUES 도 함께 바꾸고 새 버전으로 배포). -->
+              <label><input type="radio" name="pilot_tier" value="마감 돕기 4.9만" data-pilot>신청 · 마감 돕기 (월 4만 9천 원, 49,000원)</label>
+              <label><input type="radio" name="pilot_tier" value="매출 늘리기 4.9만" data-pilot>신청 · 매출 늘리기 (월 4만 9천 원, 49,000원)</label>
               <label><input type="radio" name="pilot_tier" value="설명 듣고 결정">설명을 먼저 듣고 정할게요</label>
               <label><input type="radio" name="pilot_tier" value="의향 없음">지금은 의향이 없어요</label>
             </div>
